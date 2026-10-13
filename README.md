@@ -7,6 +7,7 @@ Here is the full CAD model:
 Front and back of the PCB:
 <img width="1220" height="843" alt="image" src="Images/TomePCBFront.png" />
 <img width="1220" height="843" alt="image" src="Images/TomePCBBack.png" />
+<img width="1220" height="843" alt="image" src="Images/TomePCBDesign.png" />
 And here is the schematic for the design:
 <img width="1220" height="843" alt="image" src="Images/TomeSchem.png" />
 Cost Breakdown:<br>
