@@ -17,3 +17,5 @@ $100 for e-paper display, extra cable, battery, and micro-sd card
 $30 for enclosure and assembly costs (filament, more solder, and outer case materials<br>
 Amazon list: <a href="https://www.amazon.com/hz/wishlist/ls/1FPKA3BWPPRNU?ref_=wl_share" target="_blank">HERE</a> <br>
 Total: $181
+
+<br>AI-DISCLOSURE: AI was used for for debugging and error isolation. Though most of the firmware is my own, the csv reader and text utility are generated.
